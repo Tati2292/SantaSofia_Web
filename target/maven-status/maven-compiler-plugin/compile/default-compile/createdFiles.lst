@@ -1,0 +1,15 @@
+com\santasofia\servlet\LogoutServlet.class
+com\santasofia\dao\ProductoDAO.class
+com\santasofia\model\Cliente.class
+com\santasofia\servlet\PedidoServlet.class
+com\santasofia\servlet\AuthServlet.class
+com\santasofia\servlet\ProductoServlet.class
+com\santasofia\model\Usuario.class
+com\santasofia\dao\ClienteDAO.class
+com\santasofia\filter\EncodingFilter.class
+com\santasofia\servlet\ClienteServlet.class
+com\santasofia\dao\PedidoDAO.class
+com\santasofia\model\Producto.class
+com\santasofia\dao\UsuarioDAO.class
+com\santasofia\servlet\MovimientoServlet.class
+com\santasofia\config\DB.class
